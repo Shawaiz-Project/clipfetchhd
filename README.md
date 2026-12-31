@@ -1,5 +1,7 @@
 # ClipFetchHD
 
+[server.ts](server.ts) · [src](src) · [test](test)
+
 **ClipFetchHD** is a full-stack web application for downloading publicly accessible Instagram Reels as MP4 files through a simple, responsive interface.
 
 The project includes a production-ready Reel extraction pipeline, video preview and download flow, admin dashboard, CMS, blog management, SEO tools, analytics, theme controls, and configurable advertising placements.
